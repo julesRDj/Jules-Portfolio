@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jules Roshan De Jesus | Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-dark: #0a0b10;
+            --card-bg: #161b22;
+            --accent-cyan: #00f2ff;
+            --accent-blue: #007bff;
+            --text-gray: #b1b1b1;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .mono { font-family: 'Fira Code', monospace; }
+
+        /* Navbar Customization */
+        .navbar {
+            background-color: rgba(10, 11, 16, 0.95);
+            border-bottom: 1px solid var(--accent-blue);
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-link {
+            color: white !important;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: var(--accent-cyan) !important;
+            text-shadow: 0 0 10px var(--accent-cyan);
+        }
+
+        /* Hero Section */
+        #hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #112240 0%, #0a0b10 100%);
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .accent-text {
+            color: var(--accent-cyan);
+        }
+
+        /* Cards & Sections */
+        .section-padding { padding: 100px 0; }
+
+        .custom-card {
+            background: var(--card-bg);
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+            height: 100%;
+        }
+
+        .custom-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent-cyan);
+            box-shadow: 0 10px 30px rgba(0, 242, 255, 0.1);
+        }
+
+        .skill-badge {
+            background: rgba(0, 242, 255, 0.1);
+            border: 1px solid var(--accent-cyan);
+            color: var(--accent-cyan);
+            padding: 5px 15px;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 5px;
+            font-size: 0.9rem;
+        }
+
+        .btn-cyber {
+            border: 1px solid var(--accent-cyan);
+            color: var(--accent-cyan);
+            background: transparent;
+            padding: 10px 25px;
+            transition: 0.3s;
+        }
+
+        .btn-cyber:hover {
+            background: var(--accent-cyan);
+            color: #000;
+            box-shadow: 0 0 20px var(--accent-cyan);
+        }
+
+        footer {
+            border-top: 1px solid #30363d;
+            padding: 30px 0;
+            color: var(--text-gray);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white mono" href="#">JR<span class="accent-text">_</span>DJ</a>
+            <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase small fw-bold">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tech-stack">Tech Stack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <div class="container">
+            <h1 class="hero-title mb-3">Jules Roshan <span class="accent-text">De Jesus</span></h1>
+            <p class="lead mb-4 mono text-white-50">"Learning Today, Building Tomorrow."</p>
+            <h5 class="text-uppercase tracking-widest fw-light">Dream Job: <span class="text-white fw-bold">Cybersecurity Specialist</span></h5>
+            <div class="mt-5">
+                <a href="#contact" class="btn btn-cyber">Initialize Contact</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2 class="mb-4 accent-text mono">> Who_am_I?</h2>
+                <p class="fs-5 text-gray">I am an IT student at <strong>STI Malolos</strong> with a burning passion for securing the digital landscape. I focus on understanding how systems break so I can learn how to fix and protect them.</p>
+                <div class="mt-4">
+                    <h5 class="text-white mb-3">Affiliations:</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="accent-text me-2">▹</i> STI IT Student Organization</li>
+                        <li><i class="accent-text me-2">▹</i> The Blaze Org CGO</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <div class="p-5 border border-secondary rounded-3 opacity-50 mono">
+                    [System Status: Active]<br>
+                    [Location: Malolos]<br>
+                    [Role: Student / Researcher]
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech-stack" class="section-padding bg-black">
+        <div class="container text-center">
+            <h2 class="mb-5 accent-text mono">Tech_Stack</h2>
+            <div class="d-flex flex-wrap justify-content-center">
+                <div class="skill-badge">HTML</div>
+                <div class="skill-badge">CSS</div>
+                <div class="skill-badge">Bootstrap</div>
+                <div class="skill-badge">JavaScript</div>
+                <div class="skill-badge">Python</div>
+                <div class="skill-badge">Networking Fundamentals</div>
+                <div class="skill-badge">Java</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-padding container">
+        <h2 class="mb-5 accent-text mono text-center">Deployed_Projects</h2>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card custom-card p-4">
+                    <h3>My Portfolio Webpage</h3>
+                    <p class="text-gray">WST Task Performance.</p>
+                    <p class="accent-text small">#Java #Arraylist</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card custom-card p-4">
+                    <h3>POS System for a Small Cafe</h3>
+                    <p class="text-gray">A POS system for a small café that handles order processing, sales tracking, and inventory management to improve efficiency and accuracy.</p>
+                    <p class="accent-text small">#POSSystem #FinanceTool</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section-padding bg-black">
+        <div class="container">
+            <h2 class="mb-5 accent-text mono text-center">Certifications_&_Webinars</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <ul class="list-group list-group-flush bg-transparent">
+                        <li class="list-group-item bg-transparent text-white border-secondary py-3">
+                            <span class="accent-text me-3">01.</span> Freshman Orientation with Syntax Organization
+                        </li>
+                        <li class="list-group-item bg-transparent text-white border-secondary py-3">
+                            <span class="accent-text me-3">02.</span> Bridging Knowledge: Exploring Digital Divide, Cybersecurity and OS Trends, Professionalism in the IT Industry, and Programming
+                        </li>
+                        <li class="list-group-item bg-transparent text-white border-secondary py-3">
+                            <span class="accent-text me-3">03.</span> SYNTAX Endgame — The Second IT Congress: Gaming Towards Excellence
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding container text-center">
+        <h2 class="mb-5 accent-text mono">Get_In_Touch</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <p class="mb-4">Feel free to reach out for collaborations or just a friendly chat about tech!</p>
+                <div class="mb-4">
+                    <p>Email: <span class="accent-text">jules12roshan@email.com</span></p>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="https://www.facebook.com/dj.shnn" target="_blank" class="text-white text-decoration-none">Facebook</a>
+                        <a href="https://www.linkedin.com/in/julesroshdj" target="_blank" class="text-white text-decoration-none">LinkedIn</a>
+                    </div>
+                </div>
+                <button id="visitBtn" class="btn btn-cyber mt-3">Finalize Connection</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center">
+        <p class="mb-0">&copy; 2026 Jules Roshan De Jesus. Built with &lt;/&gt; and Security in Mind.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        
+        document.getElementById('visitBtn').addEventListener('click', function() {
+            alert('Thanks for visiting my portfolio, connection established! - Jules');
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
